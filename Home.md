@@ -1,4 +1,4 @@
-** union_doc-translate ** 工程主要是UC Union整理的广告相关知识文档以及业界相关规范等文档翻译。
+union_doc-translate 工程主要是UC Union整理的广告相关知识文档以及业界相关规范等文档翻译。
 
 ##重要站点及链接：
 
