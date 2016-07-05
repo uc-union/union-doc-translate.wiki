@@ -4,8 +4,10 @@
 ## 1.2 Credits / Project History
 ## 1.3 Resources
 ## 1.4 Version History
-# 2. Native Ads Basics
+# 2. 原生广告基本信息
+原生广告是一种在线广告方式， 在这种广告方式中， 广告主通过在用户正在体验的上下文中提供内容来获取其注意力。原生广告格式与用户正体验的内容不论从形式上还是从功能上都是高度匹配的。这与传统的banner和插屏广告是不同的， 那两种广告都是在独立的空间展示， 没有考虑与周围环境的融合。
 ## 2.1 IAB Core Six
+[IAB Native Advertising Playbook]
 ## 2.2 Data Format
 ## 2.3 Versioning
 ## 2.4 Customization and Extensions
