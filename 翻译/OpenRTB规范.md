@@ -694,112 +694,112 @@ ${AUCTION_PRICE:B64}
 
 | 值 | 描述 | 中文释义 |
 | --- | --- | --- |
-| IAB1 | Arts & Entertainment | |
-| IAB1-1 | Books & Literature | |
-| IAB1-2 | Celebrity Fan/Gossip | |
-| IAB1-3 | Fine Art | |
-| IAB1-4 | Humor | |
-| IAB1-5 | Movies | |
-| IAB1-6 | Music | |
-| IAB1-7 | Television | |
-| IAB2 | Automotive | |
-| IAB2-1 | Auto Parts | |
-| IAB2-2 | Auto Repair | |
-| IAB2-3 | Buying/Selling Cars | |
-| IAB2-4 | Car Culture | |
-| IAB2-5 | Certified Pre-Owned | |
+| IAB1 | Arts & Entertainment | 艺术与娱乐 |
+| IAB1-1 | Books & Literature | 书籍与文学 |
+| IAB1-2 | Celebrity Fan/Gossip | 名人粉丝/八卦 |
+| IAB1-3 | Fine Art | 美术 |
+| IAB1-4 | Humor | 幽默 |
+| IAB1-5 | Movies | 电影 |
+| IAB1-6 | Music | 音乐 |
+| IAB1-7 | Television | 电视 |
+| IAB2 | Automotive | 汽车 |
+| IAB2-1 | Auto Parts | 汽车配件 |
+| IAB2-2 | Auto Repair | 汽车维修 |
+| IAB2-3 | Buying/Selling Cars | 汽车买卖 |
+| IAB2-4 | Car Culture | 汽车文化 |
+| IAB2-5 | Certified Pre-Owned | 二手车买卖 |
 | IAB2-6 | Convertible | |
-| IAB2-7 | Coupe | |
-| IAB2-8 | Crossover | |
-| IAB2-9 | Diesel | |
-| IAB2-10 | Electric Vehicle | |
-| IAB2-11 | Hatchback | |
-| IAB2-12 | Hybrid | |
-| IAB2-13 | Luxury | |
-| IAB2-14 | Minivan | |
-| IAB2-15 | Motorcycles | |
-| IAB2-16 | Off-Road Vehicles | |
-| IAB2-17 | Performance Vehicles | |
-| IAB2-18 | Pickup | |
-| IAB2-19 | Road-Side Assistance | |
-| IAB2-20 | Sedan | |
-| IAB2-21 | Trucks & Accessories | |
-| IAB2-22 | Vintage Cars | |
-| IAB2-23 | Wagon | |
-| IAB3 | Business | |
-| IAB3-1 | Advertising | |
-| IAB3-2 | Agriculture | |
-| IAB3-3 | Biotech/Biomedical | |
-| IAB3-4 | Business Software | |
-| IAB3-5 | Construction | |
-| IAB3-6 | Forestry | |
-| IAB3-7 | Government | |
-| IAB3-8 | Green Solutions | |
-| IAB3-9 | Human Resources | |
-| IAB3-10 | Logistics | |
-| IAB3-11 | Marketing | |
-| IAB3-12 | Metals | |
-| IAB4 | Careers | |
-| IAB4-1 | Career Planning | |
-| IAB4-2 | College | |
-| IAB4-3 | Financial Aid | |
-| IAB4-4 | Job Fairs | |
-| IAB4-5 | Job Search | |
-| IAB4-6 | Resume Writing/Advice | |
-| IAB4-7 | Nursing | |
-| IAB4-8 | Scholarships | |
-| IAB4-9 | Telecommuting | |
-| IAB4-10 | U.S. Military | |
-| IAB4-11 | Career Advice | |
-| IAB5 | Education | |
-| IAB5-1 | 7-12 | Education | |
-| IAB5-2 | Adult Education | |
-| IAB5-3 | Art History | |
-| IAB5-4 | College Administration | |
-| IAB5-5 | College Life | |
-| IAB5-6 | Distance Learning | |
-| IAB5-7 | English as a 2nd Language | |
-| IAB5-8 | Language Learning | |
-| IAB5-9 | Graduate School | |
-| IAB5-10 | Homeschooling | |
-| IAB5-11 | Homework/Study Tips | |
-| IAB5-12 | K-6 | Educators | |
-| IAB5-13 | Private School | |
-| IAB5-14 | Special Education | |
-| IAB5-15 | Studying Business | |
-| IAB6 | Family & Parenting | |
-| IAB6-1 | Adoption | |
-| IAB6-2 | Babies & Toddlers | |
-| IAB6-3 | Daycare/Pre School | |
-| IAB6-4 | Family Internet | |
-| IAB6-5 | Parenting - K-6 | Kids | |
-| IAB6-6 | Parenting teens | |
-| IAB6-7 | Pregnancy | |
-| IAB6-8 | Special Needs Kids | |
-| IAB6-9 | Eldercare | |
-| IAB7 | Health & Fitness | |
-| IAB7-1 | Exercise | |
-| IAB7-2 | ADD | |
-| IAB7-3 | AIDS/HIV | |
-| IAB7-4 | Allergies | |
-| IAB7-5 | Alternative Medicine | |
-| IAB7-6 | Arthritis | |
-| IAB7-7 | Asthma | |
-| IAB7-8 | Autism/PDD | |
-| IAB7-9 | Bipolar Disorder | |
-| IAB7-10 | Brain Tumor | |
-| IAB7-11 | Cancer | |
-| IAB7-12 | Cholesterol | |
-| IAB7-13 | Chronic Fatigue Syndrome | |
-| IAB7-14 | Chronic Pain | |
-| IAB7-15 | Cold & Flu | |
-| IAB7-16 | Deafness | |
-| IAB7-17 | Dental Care | |
-| IAB7-18 | Depression | |
-| IAB7-19 | Dermatology | |
-| IAB7-20 | Diabetes | |
-| IAB7-21 | Epilepsy | |
-| IAB7-22 | GERD/Acid Reflux | |
+| IAB2-7 | Coupe | 双门跑车 |
+| IAB2-8 | Crossover | 跨界车 |
+| IAB2-9 | Diesel | 柴油机 |
+| IAB2-10 | Electric Vehicle | 电动汽车 |
+| IAB2-11 | Hatchback | 有仓门式后背的汽车 |
+| IAB2-12 | Hybrid | 混合动力车 |
+| IAB2-13 | Luxury | 豪华车 |
+| IAB2-14 | Minivan | 小货车 |
+| IAB2-15 | Motorcycles | 摩托车 |
+| IAB2-16 | Off-Road Vehicles | 越野车 |
+| IAB2-17 | Performance Vehicles | 车辆性能 |
+| IAB2-18 | Pickup | 皮卡 |
+| IAB2-19 | Road-Side Assistance | 路边援助 |
+| IAB2-20 | Sedan | 轿车 |
+| IAB2-21 | Trucks & Accessories | 卡车及配件 |
+| IAB2-22 | Vintage Cars | 老爷车 |
+| IAB2-23 | Wagon | 马车 |
+| IAB3 | Business | 商业 |
+| IAB3-1 | Advertising | 广告 |
+| IAB3-2 | Agriculture | 农艺 |
+| IAB3-3 | Biotech/Biomedical | 生物技术/生物医学 |
+| IAB3-4 | Business Software | 商业软件 |
+| IAB3-5 | Construction | 建筑 |
+| IAB3-6 | Forestry | 林业 |
+| IAB3-7 | Government | 政府 |
+| IAB3-8 | Green Solutions | 绿色解决方案 |
+| IAB3-9 | Human Resources | 人力资源 |
+| IAB3-10 | Logistics | 物流 |
+| IAB3-11 | Marketing | 市场营销 |
+| IAB3-12 | Metals | 金属 |
+| IAB4 | Careers | 职业生涯 |
+| IAB4-1 | Career Planning | 职业规划 |
+| IAB4-2 | College | 大学 |
+| IAB4-3 | Financial Aid | 助学金|
+| IAB4-4 | Job Fairs | 招聘会 |
+| IAB4-5 | Job Search | 找工作 |
+| IAB4-6 | Resume Writing/Advice | 简历书写与建议 |
+| IAB4-7 | Nursing | 护理 |
+| IAB4-8 | Scholarships | 奖学金 |
+| IAB4-9 | Telecommuting | 远程办公 |
+| IAB4-10 | U.S. Military | 美国军方 |
+| IAB4-11 | Career Advice | 职业建议 |
+| IAB5 | Education | 教育 |
+| IAB5-1 | 7-12 | Education |  7-12岁教育 |
+| IAB5-2 | Adult Education | 成人教育 |
+| IAB5-3 | Art History | 艺术历史 |
+| IAB5-4 | College Administration | 大学管理 |
+| IAB5-5 | College Life | 大学生活 |
+| IAB5-6 | Distance Learning | 远程教育 |
+| IAB5-7 | English as a 2nd Language | 英语作为第二语言 |
+| IAB5-8 | Language Learning | 语言学习 |
+| IAB5-9 | Graduate School | 研究生院 |
+| IAB5-10 | Homeschooling | 在家教育 |
+| IAB5-11 | Homework/Study Tips | 作业/学习 |
+| IAB5-12 | K-6 or Educators | K-6年级教育工作者 |
+| IAB5-13 | Private School | 私立学校 |
+| IAB5-14 | Special Education | 特殊教育 |
+| IAB5-15 | Studying Business | 学习商业 |
+| IAB6 | Family & Parenting | 家庭和父母 |
+| IAB6-1 | Adoption | 收养 |
+| IAB6-2 | Babies & Toddlers | 婴幼儿 |
+| IAB6-3 | Daycare/Pre School | 托儿所 |
+| IAB6-4 | Family Internet | 家庭网络 |
+| IAB6-5 | Parenting - K-6 or Kids | K-6年级小孩的教育 |
+| IAB6-6 | Parenting teens | 青少年教育 |
+| IAB6-7 | Pregnancy | 怀孕 |
+| IAB6-8 | Special Needs Kids | 特殊需要的孩子 |
+| IAB6-9 | Eldercare | 老年人照顾 |
+| IAB7 | Health & Fitness | 健康与健身 |
+| IAB7-1 | Exercise | 锻炼 |
+| IAB7-2 | ADD | 注意力缺陷障碍 |
+| IAB7-3 | AIDS/HIV | 艾滋病 |
+| IAB7-4 | Allergies | 过敏症 |
+| IAB7-5 | Alternative Medicine | 替代医学 |
+| IAB7-6 | Arthritis | 关节炎 |
+| IAB7-7 | Asthma | 哮喘 |
+| IAB7-8 | Autism/PDD | 自闭症/发育迟缓者  |
+| IAB7-9 | Bipolar Disorder | 抑郁狂躁型忧郁症 |
+| IAB7-10 | Brain Tumor | 脑瘤 |
+| IAB7-11 | Cancer | 癌症 |
+| IAB7-12 | Cholesterol | 胆固醇 |
+| IAB7-13 | Chronic Fatigue Syndrome | 慢性疲劳综合症 |
+| IAB7-14 | Chronic Pain | 慢性疼痛 |
+| IAB7-15 | Cold & Flu | 感冒和流感 |
+| IAB7-16 | Deafness | 耳聋 |
+| IAB7-17 | Dental Care | 牙科保健 |
+| IAB7-18 | Depression | 抑郁症 |
+| IAB7-19 | Dermatology | 皮肤病学 |
+| IAB7-20 | Diabetes | 糖尿病 |
+| IAB7-21 | Epilepsy | 癫痫 |
+| IAB7-22 | GERD/Acid Reflux |  胃食管反流/胃酸倒流 |
 | IAB7-23 | Headaches/Migraines | |
 | IAB7-24 | Heart Disease | |
 | IAB7-25 | Herbs for Health | |
