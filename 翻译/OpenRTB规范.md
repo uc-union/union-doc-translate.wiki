@@ -1088,24 +1088,201 @@ ${AUCTION_PRICE:B64}
 | IAB26-4 | Copyright Infringement | |
 
 
+## 5.2 Banner 广告类型
+
+下表展示了除被展示者站点设置限制的交易平台可以接受的广告类型。
+| 值 | 描述 |
+| --- | --- |
+| 1 | XHTML 文本广告（通常用于移动手机）|
+| 2 | XHTML Banner 广告 （通常用于移动手机）|
+| 3 | javascript 广告， 必须是合法的XHTML(即用script标签包裹) |
+| 4 | iframe广告 |
+
+## 5.3 Creative 属性
+
+下表展示了广告物料属性的标准列表， 用于描述一个被提供的广告或者作为限制提供。
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | 音频广告（自动播放）|
+| 2 | 音频广告 （用户触发）|
+| 3 | 可伸展 （自动）|
+| 4 | 可伸展 （用户点击触发）|
+| 5 | 可伸展 （用户翻转触发）|
+| 6 | Banner内视频广告 （自动播放）|
+| 7 | Banner内视频广告 （用户触发）|
+| 8 | 弹出广告 （例如， 在退出之前，之后或者当退出的时候）|
+| 9 | Provocative or Suggestive Imagery |
+| 10 | Shaky, Flashing, Flickering, Extreme Animation, Smileys |
+| 11 | 调查问卷 |
+| 12 | 文本广告 |
+| 13 | 用户互动 （比如，嵌入式游戏）|
+| 14 | 窗口对话框或弹出提示框 |
+| 15 | 具有音频开关按钮 |
+| 16 | 广告可以被跳过（例如，片头广告视频的跳过按钮）|
+
+## 5.4 广告位置
+
+下表描述了广告相对于可见范围的位置。表中的**值**继承自IAB QAG. 实现者应当保持与QAG中值同步。
+
+| 值 | 描述 |
+| --- | --- |
+| 0 | 未知 |
+| 1 | Above the Fold |
+| 2 | DEPRECATED - May or may not be initially visible depending on screen size/resolution |
+| 3 | Below the Fold |
+| 4 | Header |
+| 5 | Footer |
+| 6 | Sidebar |
+| 7 | Full Screen |
 
 
-## 5.2 Banner Ad Types
-## 5.3 Creative Attributes
-## 5.4 Ad Position
-## 5.5 Expandable Direction
-## 5.6 API Frameworks
-## 5.7 Video Linearity
-## 5.8 Video Bid Response Protocols
-## 5.9 Video Playback Methods
-## 5.10 Video Start Delay
-## 5.11 Video Quality
-## 5.12 VAST Companion Types
-## 5.13 Content Delivery Methods
-## 5.14 Content Context
-## 5.15 QAG Media Rating
-## 5.16 Location Type
-## 5.17 Device Type
+## 5.5 伸展方向
+
+下表罗列了一个可伸展广告可以伸展的方向，考虑了广告单元在页面汇总的位置以及被内容的限制。
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | Left |
+| 2 | Right |
+| 3 | Up |
+| 4 | Down |
+| 5 | Full Screen |
+
+## 5.6 API 框架
+下表罗列了展示者支持的API框架。 注意MRAID-1是MRAID-2的子集。在OpenRTB2.1及之前版本，“3”对应的是"MRAID", 然而并不是所有MARID兼容的API可以理解MRAID-2的特性，所以最安全的方式是将3理解为MRAID-1.在OpenRTB2.2中， 该值已经被显式标明了， MRAID-2也使用值5被加入。
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | VPAID 1.0 |
+| 2 | VPAID 2.0 |
+| 3 | MARID-1 |
+| 4 | ORMMA |
+| 5 | MRAID-2 |
+
+## 5.7 视频 Linearity
+下表描述了视频 linearity的选项， “in-stream" 或者 ”linear" 表示在视频开始，中间或者结束插入的视频广告， 用户被强制观看广告内容。 “overlay"或者”non-linear"指那种在视频内容之上的广告。
+
+这个实行是可选的， 竞拍者可以根据其是否在竞价请求中出现按照如下规则解析：
+- 如果该值没有被设置， 任何广告（不管是否是linear)都可以在竞价响应中出现。
+- 如果被设置了，仅指定类型的关高可以在竞价响应中出现。
+
+读者需要注意：该表中的值继承自IAB QAG.实现者应当与最新的QAG值保持一致。
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | Linear/in-stream |
+| 2 | Non-Linear/Overlay |
+
+## 5.8 视频竞价响应协议
+
+下表罗列了交易平台需要支持的视频广告竞价响应协议。
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | VAST 1.0 |
+| 2 | VAST 2.0 |
+| 3 | VAST 3.0 |
+| 4 | VAST 1.0 Wrapper |
+| 5 | VAST 2.0 Wrapper |
+| 6 | VAST 3.0 Wrapper |
+
+## 5.9 视频播放方式
+
+下表罗列了不同种类的视频播放方式
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | 自动播放（有声）|
+| 2 | 自动播放 （静音）|
+| 3 | 点击播放 |
+| 4 | 鼠标经过播放 |
+
+## 5.10 视频播放延时
+
+下表罗列了视频播放延时的各种选项。如果播放延时值大于0， 表示视频中广告且该值表示广告开始播放的延时。
+| 值 | 描述 |
+| --- | --- |
+| >0 | 视频中广告，值表示广告播放延时，以秒为单位 |
+| 0 | 视频前广告 |
+| -1 | 普通视频中广告 |
+| -2 | 普通视频后广告 |
+
+## 5.11 视频质量
+
+下表罗列了视频质量选项。这些值在IAB的[long-form-video-final.pdf](http://www.iab.net/media/file/long-form-video-final.pdf)中有定义。
+| 值 | 描述 |
+| --- | --- |
+| 0 | 未知 |
+| 1 | Professionally Produced 专业制作 |
+| 2 | Prosumer 专业级 |
+| 3 | User Generated (UGC) 用户生成 |
+
+## 5.12 VAST 伴随类型
+下表罗列了允许的视频伴随广告的类型。表格继承自IAB VAST2.0+, 更多信息参考[www.iab.net/vast](http://www.iab.net/vast).
+
+| 值 | 描述 |
+| --- | --- |
+| 1 | 静态资源 |
+| 2 | HTML资源 |
+| 3 | iframe资源 |
+
+## 5.13 内容传输方式
+下表罗列了视频内容传输的不同方式。
+| 值 | 描述 |
+| --- | --- |
+| 1 | Streaming |
+| 2 | Progressive |
+
+## 5.14 内容上下文
+
+下表罗列了广告可能出现的内容类型选项。
+该表继承自QAG,实现者应当与QAG的相关描述保持一致。
+| 值 | 描述 |
+| --- | --- |
+| 1 | 视频（一个别用户观看的视频文件或者视频流， 包括网络电视广播）|
+| 2 | 游戏 (用户正在玩的游戏）|
+| 3 | 音乐 （一个用户正在听的音频文件或者音频流， 包括网络无线广播）|
+| 4 | 应用 （用户正在使用的交互式软件） |
+| 5 | 文本 （用户正在浏览或者阅读的文本文档， 包括web页面，电子书或者新闻文章 |
+| 6 | 其他 （其他用户正在消费的位置类型的内容） |
+| 7 | 未知 |
+
+## 5.15 QAG 媒体级别
+
+下表罗列了基于QAG的媒体内容级别。详细信息参考[http://www.iab.net/ne_guidelines](http://www.iab.net/ne_guidelines).
+| 值 | 描述 |
+| --- | --- |
+| 1 | 所有受众|
+| 2 | 大于12岁 |
+| 3 | 成年人 |
+
+## 5.16 位置类型
+
+下表罗列了位置信息来源相关的选项。
+| 值 | 描述 |
+| --- | --- |
+| 1 | GPS/定位服务 |
+| 2 | IP地址 |
+| 3 | 用户提供 （例如注册信息） |
+
+## 5.17 设备类型
+
+下表罗列了广告展示所在的视频类型。
+
+OpenRTB规范版本2.2区分了手机和平板， 建议任何竞价者添加对2.2的支持， 可以将1等价4&5解析。
+该表继承自QAG,实现者应当与QAG的相关描述保持一致。
+
+| 值 | 描述 | 备注 |
+| --- | --- | --- |
+| 1 | 手机/平板 | Version 2.0 |
+| 2 | 个人电脑 | Version 2.0 |
+| 3 | 联网电视 | Version 2.0 |
+| 4 | 手机 | New for Version 2.2 |
+| 5 | 平板 | New for Version 2.2 |
+| 6 | 联网设备 | New for Version 2.2 |
+| 7 | 机顶盒 | New for Version 2.2 |
+
 ## 5.18 Connection Type
 ## 5.19 No-Bid Reason Codes
 
