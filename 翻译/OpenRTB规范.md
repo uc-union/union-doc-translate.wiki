@@ -1291,7 +1291,33 @@ OpenRTB规范版本2.2区分了手机和平板， 建议任何竞价者添加对
 | 7 | 机顶盒 | New for Version 2.2 |
 
 ## 5.18 Connection Type
+
+下表罗列了设备网络连接方式的各种选项。
+
+| 值 | 描述 |
+| --- | --- |
+| 0 | 未知 |
+| 1 | Ethernet以太网 |
+| 2 | WIFI |
+| 3 | 移动网络，未知类型 |
+| 4 | 移动网络-2G |
+| 5 | 移动网络-3G |
+| 6 | 移动网络-4G |
+
 ## 5.19 No-Bid Reason Codes
+
+下表罗列了竞拍者不能为交易平台的展示请求提供广告的原因类型。
+| 值 | 描述 | 中文释义 |
+| --- | --- | --- | 
+| 0 | Unknown Error | 未知错误 |
+| 1 | Technical Error | 技术错误 |
+| 2 | Invalid Request | 非法请求 |
+| 3 | Known Web Spider | 已知的网络爬虫 |
+| 4 | Suspected Non-Human Traffic | 怀疑非人为请求 | 
+| 5 | Cloud, Data Center, or Proxy IP | 来自云，数据中心或者代理的IP |
+| 6 | Unsupported Device | 不支持的设备类型 | 
+| 7 | Blocked Publisher or Site | 来自受限展示者或站点 | 
+| 8 | Unmatched User | 用户不匹配 |
 
 # 6. Bid Request/Response 样例
 ## 6.1 Github Repository
