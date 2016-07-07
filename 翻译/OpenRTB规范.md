@@ -1319,19 +1319,556 @@ OpenRTB规范版本2.2区分了手机和平板， 建议任何竞价者添加对
 | 7 | Blocked Publisher or Site | 来自受限展示者或站点 | 
 | 8 | Unmatched User | 用户不匹配 |
 
-# 6. Bid Request/Response 样例
-## 6.1 Github Repository
-## 6.2 Validator
-## 6.3 Bid Requests
-### 6.3.1 Sample Banner
-### 6.3.2 Expandable Creative
-### 6.3.3 Mobile
-### 6.3.4 Video
-### 6.3.5 PMP with Direct Deal
-### 6.3.6 Native Ad
+# 6. 竞价请求/响应 示例
+## 6.1 Github 仓库地址
 
-## 6.4 Bid Responses
-### 6.4.1 Ad Served on Win Notice
+官方的OpenRTB Github仓库地址现在包括一系列已经验证的请求示例，实现者可以在实现协议的时候作为参考。
+[https://github.com/openrtb/examples](https://github.com/openrtb/examples)
+
+## 6.2 验证器
+
+OpenRTB提供了一个用于验证请求及响应json是否是有效openrtb请求或响应json的库.源文档给出的链接已经不能使用（404），可能的Github地址如下：
+[https://github.com/openrtb/openrtb2x/tree/2.0/openrtb-validator](https://github.com/openrtb/openrtb2x/tree/2.0/openrtb-validator)
+
+## 6.3 竞价请求 
+### 6.3.1 Banner请求示例
+
+以下是一个Banner广告的竞价请求示例，示例中也包含了一些可选参数。
+
+```
+{
+    "id": "80ce30c53c16e6ede735f123ef6e32361bfc7b22",
+    "at": 1,
+    "cur": [
+        "USD"
+    ],
+    "imp": [
+        {
+            "id": "1",
+            "bidfloor": 0.03,
+            "banner": {
+                "h": 250,
+                "w": 300,
+                "pos": 0
+            }
+        }
+    ],
+    "site": {
+        "id": "102855",
+        "cat": [
+            "IAB3-1"
+        ],
+        "domain": "www.foobar.com",
+        "page": "http://www.foobar.com/1234.html ",
+        "publisher": {
+            "id": "8953",
+            "name": "foobar.com",
+            "cat": [
+                "IAB3-1"
+            ],
+            "domain": "foobar.com"
+        }
+    },
+    "device": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/537.13
+(KHTML, like Gecko) Version/5.1.7 Safari/534.57.2",
+        "ip": "123.145.167.10"
+    },
+    "user": {
+        "id": "55816b39711f9b5acf3b90e313ed29e51665623f"
+    }
+}
+
+```
+
+### 6.3.2 可伸展广告物料
+
+本示例是第一个示例的改进版，增加了一些用于描述可伸展广告物料支持的参数， 并使用“Data Provider 1"传输用户相关的信息。
+
+```
+{
+    "id": "123456789316e6ede735f123ef6e32361bfc7b22",
+    "at": 2,
+    "cur": [
+        "USD"
+    ],
+    "imp": [
+        {
+            "id": "1",
+            "bidfloor": 0.03,
+            "iframebuster": [
+                "vendor1.com",
+                "vendor2.com"
+            ],
+            "banner": {
+                "h": 250,
+                "w": 300,
+                "pos": 0,
+                "battr": [
+                    13
+                ],
+                "expdir": [
+                    2,
+                    4
+                ]
+            }
+        }
+    ],
+    "site": {
+        "id": "102855",
+        "cat": [
+            "IAB3-1"
+        ],
+        "domain": "www.foobar.com",
+        "page": "http://www.foobar.com/1234.html",
+        "publisher": {
+            "id": "8953",
+            "name": "foobar.com",
+            "cat": [
+                "IAB3-1"
+            ],
+            "domain": "foobar.com"
+        }
+    },
+    "device": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/537.13
+(KHTML, like Gecko) Version/5.1.7 Safari/534.57.2",
+        "ip": "123.145.167.10"
+    },
+    "user": {
+        "id": "55816b39711f9b5acf3b90e313ed29e51665623f",
+        "buyeruid": "545678765467876567898765678987654",
+        "data": [
+            {
+                "id": "6",
+                "name": "Data Provider 1",
+                "segment": [
+                    {
+                        "id": "12341318394918",
+                        "name": "auto intenders"
+                    },
+                    {
+                        "id": "1234131839491234",
+                        "name": "auto enthusiasts"
+                    },
+                    {
+                        "id": "23423424",
+                        "name": "data-provider1-age",
+                        "value": "30-40"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+### 6.3.3 手机信息
+
+本示例使用Device对象来描述移动手机设备， 以及一个App对象来描述该请求所来自的移动端应用。
+
+```
+{
+    "id": "IxexyLDIIk",
+    "at": 2,
+    "bcat": [
+        "IAB25",
+        "IAB7-39",
+        "IAB8-18",
+        "IAB8-5",
+        "IAB9-9"
+    ],
+    "badv": [
+        "apple.com",
+        "go-text.me",
+        "heywire.com"
+    ],
+    "imp": [
+        {
+            "id": "1",
+            "bidfloor": 0.5,
+            "instl": 0,
+            "tagid": "agltb3B1Yi1pbmNyDQsSBFNpdGUY7fD0FAw",
+            "banner": {
+                "w": 728,
+                "h": 90,
+                "pos": 1,
+                "btype": [
+                    4
+                ],
+                "battr": [
+                    14
+                ],
+                "api": [
+                    3
+                ]
+            }
+        }
+    ],
+    "app": {
+        "id": "agltb3B1Yi1pbmNyDAsSA0FwcBiJkfIUDA",
+        "name": "Yahoo Weather",
+        "cat": [
+            "IAB15",
+            "IAB15-10"
+        ],
+        "ver": "1.0.2",
+        "bundle": "com.yahoo.wxapp",
+        "storeurl": "https://itunes.apple.com/id628677149",
+        "publisher": {
+            "id": "agltb3B1Yi1pbmNyDAsSA0FwcBiJkfTUCV",
+            "name": "yahoo",
+            "domain": "www.yahoo.com"
+        }
+    },
+    "device": {
+        "dnt": 0,
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 6_1 like Mac OS X)
+AppleWebKit/534.46 (KHTML, like Gecko) Version/5.1 Mobile/9A334 Safari/7534.48.3",
+        "ip": "123.145.167.189",
+        "ifa": "AA000DFE74168477C70D291f574D344790E0BB11",
+        "carrier": "VERIZON",
+        "language": "en",
+        "make": "Apple",
+        "model": "iPhone",
+        "os": "iOS",
+        "osv": "6.1",
+        "js": 1,
+        "connectiontype": 3,
+        "devicetype": 1,
+        "geo": {
+            "lat": 35.012345,
+            "lon": -115.12345,
+            "country": "USA",
+            "metro": "803",
+            "region": "CA",
+            "city": "Los Angeles",
+            "zip": "90049"
+        }
+    },
+    "user": {
+        "id": "ffffffd5135596709273b3a1a07e466ea2bf4fff",
+        "yob": 1984,
+        "gender": "M"
+    }
+}
+```
+
+### 6.3.4 视频广告示例
+
+以下示例展示了一个包含两个附加广告（其中一个可伸展）的视频广告展示， 此外， 视频内容本身在"content"对象中描述，对于本示例一些特殊需要注意的点如下：
+
+- **protocol:** 仅VAST2.0和VAST3.0允许。
+- **sequence:** 没有被指定，所以默认为1.
+- **battr:** 对于视频以及它的附加广告， 用户交互以及提示型广告（分别是13和14）被显式的限制。
+- **pos:** 展示了本次展示是“在内容之上”的广告。
+- **api:** 标识VPAID 1.0容器被显式支持。因此，VPAID支持的 mime-type仅仅是"application/x-shockwave-flash"以及“application/javascript".需要注意有一个隐式的限制是对于不同的mime-type有哪些类型的协议是允许的。Javascript支持在VPAID2.0之前是没有指定的， 而VPAID1.0和2.0都支持Flash.
+- **companiontype:** 标识只有静态和HTML资源被允许。
+
+```
+{
+    "id": "1234567893",
+    "at": 2,
+    "tmax": 120,
+    "imp": [
+        {
+            "id": "1",
+            "bidfloor": 0.03,
+            "video": {
+                "w": 640,
+                "h": 480,
+                "pos": 1,
+                "startdelay": 0,
+                "minduration": 5,
+                "maxduration": 30,
+                "maxextended": 30,
+                "minbitrate": 300,
+                "maxbitrate": 1500,
+                "api": [
+                    1,
+                    2
+                ],
+                "protocols": [
+                    2,
+                    3
+                ],
+                "mimes": [
+                    "video/x-flv",
+                    "video/mp4",
+                    "application/x-shockwave-flash",
+                    "application/javascript"
+                ],
+                "linearity": 1,
+                "boxingallowed": 1,
+                "playbackmethod": [
+                    1,
+                    3
+                ],
+                "delivery": [
+                    2
+                ],
+                "battr": [
+                    13,
+                    14
+                ],
+                "companionad": [
+                    {
+                        "id": "1234567893-1",
+                        "w": 300,
+                        "h": 250,
+                        "pos": 1,
+                        "battr": [
+                            13,
+                            14
+                        ],
+                        "expdir": [
+                            2,
+                            4
+                        ]
+                    },
+                    {
+                        "id": "1234567893-2",
+                        "w": 728,
+                        "h": 90,
+                        "pos": 1,
+                        "battr": [
+                            13,
+                            14
+                        ]
+                    }
+                ],
+                "companiontype": [
+                    1,
+                    2
+                ]
+            }
+        }
+    ],
+    "site": {
+        "id": "1345135123",
+        "name": "Site ABCD",
+        "domain": "siteabcd.com",
+        "cat": [
+            "IAB2-1",
+            "IAB2-2"
+        ],
+        "page": "http://siteabcd.com/page.htm",
+        "ref": "http://referringsite.com/referringpage.htm",
+        "privacypolicy": 1,
+        "publisher": {
+            "id": "pub12345",
+            "name": "Publisher A"
+        },
+        "content": {
+            "id": "1234567",
+            "series": "All About Cars",
+            "season": "2",
+            "episode": 23,
+            "title": "Car Show",
+            "cat": [
+                "IAB2-2"
+            ],
+            "keywords": "keyword-a,keyword-b,keyword-c"
+        }
+    },
+    "device": {
+        "ip": "64.124.253.1",
+        "ua": "Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.6; en-US; rv:1.9.2.16)
+Gecko/20110319 Firefox/3.6.16",
+        "os": "OS X",
+        "flashver": "10.1",
+        "js": 1
+    },
+    "user": {
+        "id": "456789876567897654678987656789",
+        "buyeruid": "545678765467876567898765678987654",
+        "data": [
+            {
+                "id": "6",
+                "name": "Data Provider 1",
+                "segment": [
+                    {
+                        "id": "12341318394918",
+                        "name": "auto intenders"
+                    },
+                    {
+                        "id": "1234131839491234",
+                        "name": "auto enthusiasts"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+### 6.3.5 带有直接交易规则的私有广告市场
+
+以下是一个带有直接交易规则的Banner广告竞价请求示例，其中包含了一些可选参数。
+
+```
+{
+    "id": "80ce30c53c16e6ede735f123ef6e32361bfc7b22",
+    "at": 1,
+    "cur": [
+        "USD"
+    ],
+    "imp": [
+        {
+            "id": "1",
+            "bidfloor": 0.03,
+            "banner": {
+                "h": 250,
+                "w": 300,
+                "pos": 0
+            },
+            "pmp": {
+                "private_auction": 1,
+                "deals": [
+                    {
+                        "id": "AB-Agency1-0001",
+                        "at": 1,
+                        "bidfloor": 2.5,
+                        "wseat": [
+                            "Agency1"
+                        ]
+                    },
+                    {
+                        "id": "XY-Agency2-0001",
+                        "at": 2,
+                        "bidfloor": 2,
+                        "wseat": [
+                            "Agency2"
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "site": {
+        "id": "102855",
+        "domain": "www.foobar.com",
+        "cat": [
+            "IAB3-1"
+        ],
+        "page": "http://www.foobar.com/1234.html",
+        "publisher": {
+            "id": "8953",
+            "name": "foobar.com",
+            "cat": [
+                "IAB3-1"
+            ],
+            "domain": "foobar.com"
+        }
+    },
+    "device": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/537.13
+(KHTML, like Gecko) Version/5.1.7 Safari/534.57.2",
+        "ip": "123.145.167.10"
+    },
+    "user": {
+        "id": "55816b39711f9b5acf3b90e313ed29e51665623f"
+    }
+}
+```
+
+### 6.3.6 原生广告
+
+以下是一个Native广告的竞价请求示例， 与6.3.1节描述的请求示例有点像，需要注意的是`native`对象中的`request`属性包含的是一个已编码的native广告请求字符串。字符串的具体格式需要符合Native广告请求规范，`ver`属性指明了Naitve广告符合的规范版本是1.0.
+
+```
+{
+    "id": "80ce30c53c16e6ede735f123ef6e32361bfc7b22",
+    "at": 1,
+    "cur": [
+        "USD"
+    ],
+    "imp": [
+        {
+            "id": "1",
+            "bidfloor": 0.03,
+            "native": {
+                "request": "...Native Spec request as an encoded string...",
+                "ver": "1.0",
+                "api": [
+                    3
+                ],
+                "battr": [
+                    13,
+                    14
+                ]
+            }
+        }
+    ],
+    "site": {
+        "id": "102855",
+        "cat": [
+            "IAB3-1"
+        ],
+        "domain": "www.foobar.com",
+        "page": "http://www.foobar.com/1234.html ",
+        "publisher": {
+            "id": "8953",
+            "name": "foobar.com",
+            "cat": [
+                "IAB3-1"
+            ],
+            "domain": "foobar.com"
+        }
+    },
+    "device": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/537.13
+(KHTML, like Gecko) Version/5.1.7 Safari/534.57.2",
+        "ip": "123.145.167.10"
+    },
+    "user": {
+        "id": "55816b39711f9b5acf3b90e313ed29e51665623f"
+    }
+}
+```
+
+## 6.4 竞价响应
+### 6.4.1 在胜出通知响应中返回的广告内容。
+
+以下展示了在胜出通知响应中返回的竞价响应， 对于该次展示的竞拍价格是$9.43 CPM.
+
+```
+{
+    "id": "1234567890",
+    "bidid": "abc1123",
+    "cur": "USD",
+    "seatbid": [
+        {
+            "seat": "512",
+            "bid": [
+                {
+                    "id": "1",
+                    "impid": "102",
+                    "price": 9.43,
+                    "nurl": "http://adserver.com/winnotice?impid=102",
+                    "iurl": "http://adserver.com/pathtosampleimage",
+                    "adomain": [
+                        "advertiserdomain.com"
+                    ],
+                    "cid": "campaign111",
+                    "crid": "creative112",
+                    "attr": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        12
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
+
 ### 6.4.2 VAST XML Document Returned Inline
 ### 6.4.3 Direct Deal Ad Served on Win Notice
 ### 6.4.4 Native Markup Returned Inline
