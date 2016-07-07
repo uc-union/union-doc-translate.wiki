@@ -8,9 +8,9 @@ union_doc-translate 工程主要是UC Union整理的广告相关知识文档以�
 ## 实用工具
 - [OpenRTB请求响应格式验证：](https://github.com/openrtb/openrtb2x/tree/2.0/openrtb-validator)
 - [OpenRTB Native Ad请求响应格式验证：](https://github.com/openrtb/openrtb2x/tree/2.0/native-validator)
+- [OpenRTB请求响应实例：](https://github.com/openrtb/examples)
 
 ## 主要参考资料及链接：
-- [OpenRTB请求响应实例：](https://github.com/openrtb/examples)
 
 - [OpenRTB Specification](https://github.com/openrtb/OpenRTB/blob/master/OpenRTB-API-Specification-Version-2-3-1-FINAL.pdf)
 - [OpenRTB Native Ad Specification](https://github.com/openrtb/OpenRTB/blob/master/OpenRTB-Native-Ads-Specification-1_0-Final.pdf)
