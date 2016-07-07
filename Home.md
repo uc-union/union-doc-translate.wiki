@@ -1,11 +1,15 @@
 union_doc-translate 工程主要是UC Union整理的广告相关知识文档以及业界相关规范等文档翻译。
 
-##重要站点及链接：
+## 重要站点及链接：
 
 - [IAB:](http://www.iab.com/).
 - [OpenRTB:](https://openrtb.github.io/OpenRTB/).
 
-##主要参考资料及链接：
+## 实用工具
+- [OpenRTB请求响应格式验证：](https://github.com/openrtb/openrtb2x/tree/2.0/openrtb-validator)
+- [OpenRTB Native Ad请求响应格式验证：](https://github.com/openrtb/openrtb2x/tree/2.0/native-validator)
+## 主要参考资料及链接：
+- [OpenRTB请求响应实例：](https://github.com/openrtb/examples)
 
 - [OpenRTB Specification](https://github.com/openrtb/OpenRTB/blob/master/OpenRTB-API-Specification-Version-2-3-1-FINAL.pdf)
 - [OpenRTB Native Ad Specification](https://github.com/openrtb/OpenRTB/blob/master/OpenRTB-Native-Ads-Specification-1_0-Final.pdf)
