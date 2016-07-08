@@ -1870,11 +1870,135 @@ Gecko/20110319 Firefox/3.6.16",
 ```
 
 ### 6.4.2 VAST XML Document Returned Inline
+
+以下是返回VAST文档格式的广告竞价响应示例。示例中需要注意的点如下：
+
+- 展示的竞拍价格是￥3.00CPM
+- Note that since there both a win notice URL and an inline VAST document in the adm attribute, which constitutes the ad markup. The win notice is still called, but if it were to return markup it would be ignored in favor of the contents of the adm attribute
+
+```
+{
+    "id": "123",
+    "seatbid": [
+        {
+            "bid": [
+                {
+                    "id": "12345",
+                    "impid": "2",
+                    "price": 3,
+                    "nurl": "http://example.com/winnoticeurl",
+                    "adm": "%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-
+8%22%3F%3E%0A%3CVAST%20version%3D%222.0%22%3E%0A%20%20%20%20%3CAd%20id%3D%2212345%22
+%3E%0A%20%20%20%20%20%20%20%20%3CInLine%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C
+AdSystem%20version%3D%221.0%22%3ESpotXchange%3C%2FAdSystem%3E%0A%20%20%20%20%20%20%2
+0%20%20%20%20%20%20%20%20%20%3CAdTitle%3E%3C!%5BCDATA%5BSample%20VAST%5D%5D%3E%3C%2F
+AdTitle%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CImpression%3Ehttp%3A
+%2F%2Fsample.com%3C%2FImpression%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%
+20%3CDescription%3E%3C!%5BCDATA%5BA%20sample%20VAST%20feed%5D%5D%3E%3C%2FDescription
+%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CCreatives%3E%0A%20%20%20%20
+%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CCreative%20sequence%3D%221%22%20i
+d%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%
+20%20%3CLinear%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%
+20%20%20%20%20%20%20%3CDuration%3E00%3A00%3A30%3C%2FDuration%3E%0A%20%20%20%20%20%20
+%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CTrackingEvents%
+3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%
+20%20%3C%2FTrackingEvents%3E%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2
+0%20%20%20%20%20%20%20%20%20%20%20%20%20%3CVideoClicks%3E%0A%20%20%20%20%20%20%20%20
+%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CClickThro
+ugh%3E%3C!%5BCDATA%5Bhttp%3A%2F%2Fsample.com%2Fopenrtbtest%5D%5D%3E%3C%2FClickThroug
+h%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2
+0%20%20%3C%2FVideoClicks%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20
+%20%20%20%20%20%20%20%20%20%20%3CMediaFiles%3E%0A%20%20%20%20%20%20%20%20%20%20%20%2
+0%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMediaFile%20delivery
+%3D%22progressive%22%20bitrate%3D%22256%22%20width%3D%22640%22%20height%3D%22480%22%
+20type%3D%22video%2Fmp4%22%3E%3C!%5BCDATA%5Bhttp%3A%2F%2Fsample.com%2Fvideo.mp4%5D%5
+D%3E%3C%2FMediaFile%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2
+0%20%20%20%20%20%20%20%20%3C%2FMediaFiles%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%
+20%20%20%20%20%20%20%20%20%20%20%20%3C%2FLinear%3E%0A%20%20%20%20%20%20%20%20%20%20%
+20%20%20%20%20%20%20%20%20%20%3C%2FCreative%3E%0A%20%20%20%20%20%20%20%20%20%20%20%2
+0%20%20%20%20%3C%2FCreatives%3E%0A%20%20%20%20%20%20%20%20%3C%2FInLine%3E%0A%20%20%2
+0%20%3C%2FAd%3E%0A%3C%2FVAST%3E"
+                }
+            ]
+        }
+    ]
+}
+```
+
 ### 6.4.3 Direct Deal Ad Served on Win Notice
-### 6.4.4 Native Markup Returned Inline
+
+以下示例展示了一个在胜出通知响应中提供广告内容的竞价响应。 此次展示的竞标价格是$5.00 CPM, 且依赖一个直接交易规则。
+
+```
+{
+    "id": "1234567890",
+    "bidid": "abc1123",
+    "cur": "USD",
+    "seatbid": [
+        {
+            "seat": "512",
+            "bid": [
+                {
+                    "id": "1",
+                    "impid": "102",
+                    "price": 5,
+                    "dealid": "ABC-1234-6789",
+                    "nurl": "http: //adserver.com/winnotice?impid=102",
+                    "adomain": [
+                        "advertiserdomain.com"
+                    ],
+                    "iurl": "http: //adserver.com/pathtosampleimage",
+                    "cid": "campaign111",
+                    "crid": "creative112",
+                    "adid": "314",
+                    "attr": [
+                        1,
+                        2,
+                        3,
+                        4
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
+
+### 6.4.4 直接在竞价请求中返回原生广告
+
+以下是一个返回Native广告的竞价响应，`adm`属性包含了一个Native广告竞价响应的字符串，该字符串的内容需符合Native广告OpenRTB规范。 另外， 如果广告内容是在胜出通知的响应中提供的话， 就可以不提供`adm`属性。
 
 # 7. 实现注意事项
+
+以下部分会简要介绍某些特定的对象和域是如何被解析以及实现的。
+
 ## 7.1 COPPA Regulation Flag
+
+美国联邦交易委员会已经修改了儿童在线隐私保护法案的规则， 从2013年7月1日起生效。该提议对网站和相关的服务进行了明确的分类，如下：
+- 直接面向低于13岁的用户。
+- 从低于13岁的群体的用户收集信息。
+
+联邦委员会同时撰写了一个便于理解的FAQ, 你可以在这里找到：
+[http://business.ftc.gov/documents/Complying-with-COPPA-Frequently-Asked-Questions](http://business.ftc.gov/documents/Complying-with-COPPA-Frequently-Asked-Questions)
+
+联邦委员会的CTO, Steve Bellovin, 在2013年1月发表了一片博文， 主张为该协议建立一套统一的标准， 你可以在这里找到(翻译时本文已经被删除)：
+[https://techatftc.wordpress.com/2013/01/02/coppa-and-signaling/](https://techatftc.wordpress.com/2013/01/02/coppa-and-signaling/)
+
+**影响**
+
+FAQ中也特别指出在OpenRTB中指明是“个人信息”的相关领域信息也不能被收集。
+- 足够确认街道名称或者城市名称的地理位置信息。
+- 可以跨站点或者在线服务能够长时间稳定识别用户的信息。
+
+**实现者建议**
+
+OpenRTB的交易平台和竞价者应当：
+- 为站点提供设施，让他们能标识自己是“直接面向儿童的”。
+- 实现规则对象扩展。
+- 在广告活动中提供设施来标明其是否是针对儿童。
+- 降低地理位置信息的精确度，仅仅用于支持日志或者数据传输。
+- 根据使用状况合理控制用户标识的提取和同步。
+
 ## 7.2 PMP & Direct Deals
 ## 7.3 No-Bid Signaling
 
